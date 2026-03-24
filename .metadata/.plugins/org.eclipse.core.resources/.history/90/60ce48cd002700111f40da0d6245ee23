@@ -1,0 +1,21 @@
+package pages;
+
+import java.time.Duration;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.support.ui.WebDriverWait;
+
+import objectrepository.LoginPageRepository;
+import utils.ConfigReader;
+
+public class LoginPage {
+
+	private LoginPageRepository repo;
+	private WebDriver driver;
+	private WebDriverWait wait;
+
+
+	public void login(String username, String password) {
+		System.out.println("Title of the Page is :-  ");
+	}
+}

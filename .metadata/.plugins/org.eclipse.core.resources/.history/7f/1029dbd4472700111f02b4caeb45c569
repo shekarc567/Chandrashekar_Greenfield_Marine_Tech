@@ -1,0 +1,32 @@
+package tests;
+
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+import base.BaseTest;
+import pages.AdminLHSPage;
+import pages.LoginPage;
+import utils.ConfigReader;
+import utils.ExtentReportManager;
+import utils.Log;
+
+public class AdminLHSTest extends BaseTest {
+
+	@Test
+	public void testNavigateToUsers() {
+		Log.info("Starting Admin -> Users navigation test");
+
+		ExtentReportManager.createTest("Admin -> Users Navigation Test");
+
+		AdminLHSPage adminMenu = new AdminLHSPage(driver);
+		adminMenu.navigateToUsers();
+
+		// Assertion of Page Title
+		Assert.assertEquals(driver.getTitle(), "OrangeHRM");
+
+		// Assertion to check URL
+		System.out.println("check URL :-  " + driver.getCurrentUrl());
+		Assert.assertTrue(driver.getCurrentUrl().contains("viewSystemUsers"), "Navigation to Users page failed");
+	}
+}	
+

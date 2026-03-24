@@ -1,0 +1,37 @@
+package pages;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.support.PageFactory;
+
+import objectrepository.PIMLHSRepository;
+import utils.Log;
+
+public class PIMLHSPage {
+
+	private WebDriver driver;
+	private PIMLHSRepository repo;
+
+	public PIMLHSPage(WebDriver driver) {
+		this.driver = driver;
+		this.repo = new PIMLHSRepository();
+		PageFactory.initElements(driver, repo);
+	}
+
+	/* ================= Actions ================= */
+
+	public void clickPIMMenu() {
+		Log.info("Clicking on PIM Menu");
+		repo.menuPIMLHS.click();
+	}
+
+	public void clickConfiguration() {
+		Log.info("Clicking on Configuration sub-menu");
+		repo.submenuConfiguration.click();
+	}
+
+	public void clickUsers() {
+		Log.info("Clicking on Users menu item");
+		repo.OptionalFields.click();
+	}
+
+}

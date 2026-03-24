@@ -1,0 +1,43 @@
+package pages;
+
+import java.time.Duration;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.support.ui.WebDriverWait;
+
+import objectrepository.LoginPageRepository;
+import utils.ConfigReader;
+
+public class LoginPage {
+
+	private LoginPageRepository repo;
+	private WebDriver driver;
+	private WebDriverWait wait;
+
+	public LoginPage(WebDriver driver) {
+		this.driver = driver;
+		this.repo = new LoginPageRepository(driver); // Initialize PageFactory elements
+		this.wait = new WebDriverWait(driver,
+				Duration.ofSeconds(Long.parseLong(ConfigReader.getProperty("explicit.wait"))));
+	}
+
+//	public void enterUsername(String username) {
+//		repo.txtUsername.clear();
+//		repo.txtUsername.sendKeys(username);
+//	}
+//
+//	public void enterPassword(String password) {
+//		repo.txtPassword.clear();
+//		repo.txtPassword.sendKeys(password);
+//	}
+//
+//	public void clickLogin() {
+//		repo.btnLogin.click();
+//	}
+//
+//	public void login(String username, String password) {
+//		enterUsername(username);
+//		enterPassword(password);
+//		clickLogin();
+//	}
+}

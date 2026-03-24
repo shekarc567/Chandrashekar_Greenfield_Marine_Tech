@@ -1,0 +1,79 @@
+package tests;
+
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+import base.BaseTest;
+import pages.AdminLHSPage;
+import pages.LoginPage;
+import utils.ConfigReader;
+import utils.ExtentReportManager;
+import utils.Log;
+
+public class AdminLHSTest extends BaseTest {
+
+	@Test
+	public void testNavigateToUsers() {
+		Log.info("Starting Admin -> Users navigation test");
+
+		ExtentReportManager.createTest("Admin -> Users Navigation Test");
+
+		AdminLHSPage adminMenu = new AdminLHSPage(driver);
+		adminMenu.navigateToUsers();
+
+		// Assertion of Page Title
+		Assert.assertEquals(driver.getTitle(), "OrangeHRM");
+
+		// Assertion to check URL
+		System.out.println("check URL :-  " + driver.getCurrentUrl());
+		Assert.assertTrue(driver.getCurrentUrl().contains("viewSystemUsers"), "Navigation to Users page failed");
+	}
+
+	@Test
+	public void testNavigateToJobTitles() {
+		Log.info("Starting Admin -> Job Titles Page test");
+
+		ExtentReportManager.createTest("Admin -> Job Titles Page Test");
+
+		AdminLHSPage adminMenu = new AdminLHSPage(driver);
+		adminMenu.navigateToJobTitles();
+
+		// Assertion
+		System.out.println("check URL or page header" + driver.getCurrentUrl());
+		Assert.assertTrue(driver.getCurrentUrl().contains("viewJobTitleList"), "Navigation to Job Titles page failed");
+		Log.info("Navigation to Job Titles page successful");
+	}
+
+	@Test
+	public void testNavigateToPayGrades() {
+		Log.info("Started Admin -> Jobs -> Pay Grades Page Verification");
+		
+		ExtentReportManager.createTest("Admin ->  Pay Grades Page Test");
+		
+		AdminLHSPage adminMenu = new AdminLHSPage(driver);
+		adminMenu.navigateToPayGrades();
+		
+		// Assertion
+		System.out.println("check URL or page :-" + driver.getCurrentUrl());
+		Assert.assertTrue(driver.getCurrentUrl().contains("viewPayGrades"), "Navigation to Job Titles page failed");
+		Log.info("Navigation to Job Titles page successful");
+		
+	}
+	@Test
+	public void testNavigateToLocations() {
+		Log.info("Starting Admin -> Locations test");
+
+		ExtentReportManager.createTest("Admin -> Locations Test");
+
+		AdminLHSPage adminMenu = new AdminLHSPage(driver);
+		adminMenu.navigateToLocations();
+
+		// Assertion
+		System.out.println("check URL or page header" + driver.getCurrentUrl());
+		Assert.assertTrue(driver.getCurrentUrl().contains("admin/viewLocations"),
+				"Navigation to Locations page failed");
+		Log.info("Navigation to Locations page successful");
+	}
+	
+	
+}

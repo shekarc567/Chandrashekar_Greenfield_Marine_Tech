@@ -1,0 +1,26 @@
+package objectrepository;
+
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+
+/**
+ * PageFactory locators for Admin Left-Hand Side (LHS) Menu
+ */
+public class AdminLHSRepository {
+
+	// Admin Menu
+	@FindBy(xpath = "//span[text()='Admin']")
+	public static WebElement menuAdmin;
+
+	// User Management sub-menu
+	@FindBy(xpath = "//span[text()='User Management ']")
+	public static WebElement subMenuUserManagement;
+
+	@FindBy(xpath = "//a[text()='Users']")
+	public WebElement menuUsers;
+	
+	@FindBy(xpath = "//h5[text()='System Users']")
+	public static WebElement lblSystemUsersHeader;
+
+
+}

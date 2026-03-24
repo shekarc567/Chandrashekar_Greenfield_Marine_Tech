@@ -1,0 +1,33 @@
+package tests;
+
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+import base.BaseTest;
+import pages.PIMLHSMenuPage;
+import pages.LoginPage;
+import utils.ConfigReader;
+import utils.ExtentReportManager;
+import utils.Log;
+
+public class PIMLHSMenuTest extends BaseTest {
+	
+	@Test
+	public void testNavigateToUsers() {
+		Log.info("Starting PIM LHS Menu -> Optional Fields Page test");
+
+		ExtentReportManager.createTest("PIM -> Configuration -> Optional Fields Test");
+
+		PIMLHSMenuTest pimMenu = new PIMLHSMenuTest(driver);
+		pimMenu.navigateToOptionalFields();
+
+		// Assertion of Page Title
+		Assert.assertEquals(driver.getTitle(), "OrangeHRM");
+
+		// Assertion to check URL
+		System.out.println("check URL :-  " + driver.getCurrentUrl());
+		Assert.assertTrue(driver.getCurrentUrl().contains("viewSystemUsers"), "Navigation to Users page failed");
+	}
+
+
+}

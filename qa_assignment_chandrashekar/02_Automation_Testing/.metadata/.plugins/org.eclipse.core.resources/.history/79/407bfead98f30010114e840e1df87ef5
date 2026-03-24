@@ -1,0 +1,87 @@
+package pages;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.support.PageFactory;
+
+import objectrepository.AdminLHSRepository;
+import utils.Log;
+
+public class AdminLHSPage {
+
+	private WebDriver driver;
+	private static AdminLHSRepository repo;
+
+	public AdminLHSPage(WebDriver driver) {
+		this.driver = driver;
+		this.repo = new AdminLHSRepository();
+		PageFactory.initElements(driver, repo);
+	}
+
+	/* ================= Actions ================= */
+
+	public void clickAdminMenu() {
+		Log.info("Clicking on Admin Menu");
+		repo.menuAdmin.click();
+	}
+
+	public void clickUserManagement() {
+		Log.info("Clicking on User Management sub-menu");
+		repo.subMenuUserManagement.click();
+	}
+
+	public void clickUsers() {
+		Log.info("Clicking on Users menu item");
+		repo.menuUsers.click();
+	}
+
+	public void clickJobMenu() {
+		Log.info("Clicking on Job sub-menu");
+		repo.subMenuJob.click();
+	}
+
+	public void clickJobTitles() {
+		Log.info("Clicking on Job Titles menu item in Jobs Dropdown");
+		repo.menuJobTitles.click();
+	}
+	
+	public void clickPayGrades() {
+		Log.info("Clicking on Pay Grades menu item in Jobs Dropdown");
+		repo.menuJobTitles.click();
+	}
+	
+	public void clickOrganizationMenu() {
+		Log.info("Clicking on Organization sub-menu");
+		repo.subMenuOrganization.click();
+	}
+
+	public void clickLocations() {
+		Log.info("Clicking on Locations menu item");
+		repo.menuLocations.click();
+	}
+
+	/* ================= Business Methods ================= */
+
+	public void navigateToUsers() {
+		clickAdminMenu();
+		clickUserManagement();
+		clickUsers();
+	}
+
+	public void navigateToJobTitles() {
+		clickAdminMenu();
+		clickJobMenu();
+		clickJobTitles();
+	}
+
+	public void navigateToPayGrades() {
+		clickAdminMenu();
+		clickJobMenu();
+		clickPayGrades();
+	}
+
+	public void navigateToLocations() {
+		clickAdminMenu();
+		clickOrganizationMenu();
+		clickLocations();
+	}
+}

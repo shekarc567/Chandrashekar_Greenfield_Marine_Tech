@@ -1,0 +1,19 @@
+#Browser
+browser=chrome
+browser=firefox
+
+#OrangeHRM URL
+app.url=https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+
+# Valid Credentials
+app.username=Admin
+app.password=admin123
+
+# Invalid Credentials
+#app.username=Admi
+#app.password=admi
+
+#waits
+implicit.wait=10
+page.load.timeout=20
+explicit.wait=15

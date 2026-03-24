@@ -1,0 +1,16 @@
+package objectrepository;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+
+public class PIMLHSRepository {
+	// PIM Menu
+	@FindBy(xpath = "//span[normalize-space()='PIM']")
+	public static WebElement menuPIMLHS;
+
+	@FindBy(xpath = "//span[normalize-space()='Configuration ']")
+	public static WebElement submenuConfiguration;
+
+	@FindBy(xpath = "//span[normalize-space()='Configuration ']")
+	public static WebElement menuAdmin;
+
+}

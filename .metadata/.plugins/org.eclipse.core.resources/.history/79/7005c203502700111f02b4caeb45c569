@@ -1,0 +1,40 @@
+package tests;
+
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+import base.BaseTest;
+import pages.TrainingLHSPage;
+import pages.LoginPage;
+import utils.ConfigReader;
+import utils.ExtentReportManager;
+import utils.Log;
+import objectrepository.LoginPageRepository;
+
+public class TrainingLHSTest extends BaseTest {
+
+	@Test
+	public void testNavigateToUsers() {
+		Log.info("Starting Training LHS Page -> Users navigation test");
+
+//		ExtentReportManager.createTest("Training LHS Page-> Users Navigation Test");
+
+		// explicit login here
+	    LoginPage loginPage = new LoginPage(driver);
+	    loginPage.login(
+	        ConfigReader.getProperty("app.username"),
+	        ConfigReader.getProperty("app.password")
+	    );
+	    
+		TrainingLHSPage trainingMenu = new TrainingLHSPage(driver);
+		trainingMenu.navigateToTrainingPage();
+
+		// Assertion of Page Title
+		Assert.assertEquals(driver.getTitle(), "Shiparc.AI");
+
+		// Assertion to check URL
+		System.out.println("check URL :-  " + driver.getCurrentUrl());
+		Assert.assertTrue(driver.getCurrentUrl().contains("training"), "Navigation to training page failed");
+	}
+}	
+

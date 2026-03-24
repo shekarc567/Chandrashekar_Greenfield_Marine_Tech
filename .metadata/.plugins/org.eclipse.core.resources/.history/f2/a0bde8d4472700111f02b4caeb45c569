@@ -1,0 +1,45 @@
+package pages;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.support.PageFactory;
+
+import objectrepository.AdminLHSRepository;
+import utils.Log;
+
+public class AdminLHSPage {
+
+	private WebDriver driver;
+	private AdminLHSRepository repo;
+
+	public AdminLHSPage(WebDriver driver) {
+		this.driver = driver;
+		this.repo = new AdminLHSRepository();
+		PageFactory.initElements(driver, repo);
+	}
+
+	/* ================= Actions ================= */
+
+	public void clickAdminMenu() {
+		Log.info("Clicking on Admin Menu");
+		repo.menuAdmin.click();
+	}
+
+	public void clickUserManagement() {
+		Log.info("Clicking on User Management sub-menu");
+		repo.subMenuUserManagement.click();
+	}
+
+	public void clickUsers() {
+		Log.info("Clicking on Users menu item");
+		repo.menuUsers.click();
+	}
+
+	/* ================= Business Methods ================= */
+
+	public void navigateToUsers() {
+		clickAdminMenu();
+		clickUserManagement();
+		clickUsers();
+	}
+
+}

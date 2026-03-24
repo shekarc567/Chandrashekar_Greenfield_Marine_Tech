@@ -1,0 +1,11 @@
+<suite name="LoginSuite">
+    <test name="LoginTest">
+        <classes>
+            <class name="tests.AdminLHSTest">
+                <methods>
+                    <include name="testNavigateToPayGrades"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

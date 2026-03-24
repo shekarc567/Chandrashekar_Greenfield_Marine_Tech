@@ -1,0 +1,45 @@
+package pages;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.support.PageFactory;
+
+import objectrepository.TrainingLHSRepository;
+import utils.Log;
+
+public class TrainingLHSPage {
+
+	private WebDriver driver;
+	private TrainingLHSRepository repo;
+
+	public TrainingLHSPage(WebDriver driver) {
+		this.driver = driver;
+		this.repo = new TrainingLHSRepository();
+		PageFactory.initElements(driver, repo);
+	}
+
+	/* ================= Actions ================= */
+
+	public void clickTrainingMenu() {
+		Log.info("Clicking on Training LHS Menu");
+		repo.menuTraining.click();
+	}
+
+	public void clickViewDetails() {
+		Log.info("Clicking on User Management sub-menu");
+		repo.clickonVIEWDWTAILS.click();
+	}
+
+	public void clickUsers() {
+		Log.info("Clicking on Users menu item");
+		repo.menuUsers.click();
+	}
+
+	/* ================= Business Methods ================= */
+
+	public void navigateToTrainingPage() {
+		clickTrainingMenu();
+		clickViewDetails();
+		clickUsers();
+	}
+
+}
