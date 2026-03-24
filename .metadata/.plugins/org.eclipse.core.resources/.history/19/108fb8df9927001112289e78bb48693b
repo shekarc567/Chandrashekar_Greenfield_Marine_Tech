@@ -1,0 +1,19 @@
+#Browser
+browser=chrome
+#browser=firefox
+
+#OrangeHRM URL
+app.url=https://project.shiparc.ai/
+
+# Valid Credentials
+app.username=peter.jackson
+app.password=mdly@5858
+
+# Invalid Credentials
+#app.username=Admin
+#app.password=123
+
+#waits
+implicit.wait=100
+page.load.timeout=200
+explicit.wait=150

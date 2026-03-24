@@ -29,5 +29,13 @@ public class LoginPageRepository {
 
 	@FindBy(xpath = "//button[@type='submit']")
 	public WebElement btnLogin;
+	
+	@FindBy(xpath = "//span[normalize-space()='Report']")
+	public WebElement clickOnReport;
+	
+	@FindBy(xpath = "//span[normalize-space()='VIEW REPORTS']")
+	public WebElement clickOnViewReports;
 
+	@FindBy(xpath = "//span[normalize-space()='1W']")
+	public WebElement clickOn1Week;
 }

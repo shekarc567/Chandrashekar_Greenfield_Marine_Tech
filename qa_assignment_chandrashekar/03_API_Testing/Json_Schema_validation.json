@@ -1,0 +1,307 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Generated schema for Root",
+  "type": "object",
+  "properties": {
+    "trainings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "createdAt": {
+            "type": "string"
+          },
+          "updatedAt": {
+            "type": "string"
+          },
+          "createdById": {
+            "type": "string"
+          },
+          "updatedById": {
+            "type": "string"
+          },
+          "companyId": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "duration": {
+            "type": "number"
+          },
+          "points": {
+            "type": "number"
+          },
+          "category": {
+            "type": "string"
+          },
+          "trainingCategoryId": {
+            "type": "string"
+          },
+          "quiz": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "options": {
+                  "type": "object",
+                  "properties": {
+                    "1": {
+                      "type": "string"
+                    },
+                    "2": {
+                      "type": "string"
+                    },
+                    "3": {
+                      "type": "string"
+                    },
+                    "4": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "1",
+                    "2",
+                    "3",
+                    "4"
+                  ]
+                },
+                "question": {
+                  "type": "string"
+                },
+                "sequence": {
+                  "type": "number"
+                },
+                "rightAnswer": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "id",
+                "options",
+                "question",
+                "sequence",
+                "rightAnswer"
+              ]
+            }
+          },
+          "publishedOn": {
+            "type": "string"
+          },
+          "expiresOn": {
+            "type": "string"
+          },
+          "validity": {},
+          "originSource": {
+            "type": "string"
+          },
+          "pdf": {
+            "type": "string"
+          },
+          "video": {
+            "type": "string"
+          },
+          "originalFileName": {
+            "type": "string"
+          },
+          "forSpecificUsers": {
+            "type": "boolean"
+          },
+          "users": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "forSpecificVessels": {
+            "type": "boolean"
+          },
+          "vessels": {
+            "type": "array",
+            "items": {}
+          },
+          "forSpecificRanks": {
+            "type": "boolean"
+          },
+          "ranks": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "forSpecificCompany": {
+            "type": "boolean"
+          },
+          "companies": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "canBeDownloaded": {
+            "type": "boolean"
+          },
+          "areQuestionRequiredForCompletion": {
+            "type": "boolean"
+          },
+          "deleted": {
+            "type": "boolean"
+          },
+          "createCertificate": {
+            "type": "boolean"
+          },
+          "isInduction": {
+            "type": "boolean"
+          },
+          "autoRepublishEnabled": {
+            "type": "boolean"
+          },
+          "republishEveryNDays": {
+            "type": "number"
+          },
+          "nextRepublishAt": {
+            "type": "string"
+          },
+          "originalTrainingId": {
+            "type": "string"
+          },
+          "republishUntilDate": {
+            "type": "string"
+          },
+          "trainingCategory": {
+            "type": "object",
+            "properties": {
+              "categoryName": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "categoryName"
+            ]
+          },
+          "createdBy": {
+            "type": "object",
+            "properties": {
+              "firstName": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "firstName",
+              "name"
+            ]
+          },
+          "updatedBy": {
+            "type": "object",
+            "properties": {
+              "firstName": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "firstName",
+              "name"
+            ]
+          },
+          "fileCompressionStatus": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "createdAt": {
+                "type": "string"
+              },
+              "updatedAt": {
+                "type": "string"
+              },
+              "key": {
+                "type": "string"
+              },
+              "compressionStatus": {
+                "type": "string"
+              },
+              "published": {
+                "type": "boolean"
+              },
+              "trainingId": {
+                "type": "string"
+              },
+              "createdById": {},
+              "updatedById": {}
+            },
+            "required": [
+              "id",
+              "createdAt",
+              "updatedAt",
+              "key",
+              "compressionStatus",
+              "published",
+              "trainingId",
+              "createdById",
+              "updatedById"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "createdAt",
+          "updatedAt",
+          "createdById",
+          "updatedById",
+          "companyId",
+          "name",
+          "description",
+          "duration",
+          "category",
+          "trainingCategoryId",
+          "quiz",
+          "publishedOn",
+          "expiresOn",
+          "validity",
+          "originSource",
+          "originalFileName",
+          "forSpecificUsers",
+          "users",
+          "forSpecificVessels",
+          "vessels",
+          "forSpecificRanks",
+          "ranks",
+          "forSpecificCompany",
+          "companies",
+          "canBeDownloaded",
+          "areQuestionRequiredForCompletion",
+          "deleted",
+          "createCertificate",
+          "isInduction",
+          "autoRepublishEnabled",
+          "trainingCategory",
+          "createdBy",
+          "updatedBy"
+        ]
+      }
+    },
+    "count": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "trainings",
+    "count"
+  ]
+}

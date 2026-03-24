@@ -31,5 +31,6 @@ public class LoginTest extends BaseTest {
 		Assert.assertEquals(Title, "Shiparc.AI", "Login failed or title mismatch");
 		test.pass("Login successful for user: " + username);
 		
+		loginPage.navigateToReports();
 	}
 }

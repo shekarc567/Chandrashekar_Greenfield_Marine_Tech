@@ -1,0 +1,2322 @@
+{
+  "trainings": [
+    {
+      "id": "f160cfe4-4f4e-4bf8-8dcc-77322054077c",
+      "createdAt": "2026-02-09T02:37:41.784Z",
+      "updatedAt": "2026-02-09T02:37:41.784Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "test future ",
+      "description": "test",
+      "duration": 60000,
+      "points": 1,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdp01372bp8aymlpmfq",
+      "quiz": [],
+      "publishedOn": "2026-04-10T05:00:00.000Z",
+      "expiresOn": "2026-02-10T02:36:43.892Z",
+      "validity": null,
+      "originSource": "tessst",
+      "pdf": "b8260632-940f-4651-9a24-25528f18b0ea.pdf",
+      "video": null,
+      "originalFileName": "Head Injury in Engine Room.pdf",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": false,
+      "deleted": false,
+      "createCertificate": false,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Marine Notices"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": null
+    },
+    {
+      "id": "287c4b76-98ce-4917-81ef-f48ed8b453ab",
+      "createdAt": "2026-03-22T13:18:22.519Z",
+      "updatedAt": "2026-03-22T13:21:35.944Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "Ami Test 3 QA Resume & Health Bulletin category",
+      "description": "Amitha's QA Resume is attached & Health Bulletin is selected as the category. No training points are added.",
+      "duration": 900000,
+      "points": null,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdo01362bp81u3z0owd",
+      "quiz": [
+        {
+          "id": "e2bc97d8-d88a-4606-8458-a5eb10f4ec82",
+          "options": {
+            "1": "Lowers the number of critical UI bugs by exactly 40% before launch.",
+            "2": "Increases overall test coverage for core modules by approximately 40%.",
+            "3": "Reduces manual data entry by 85% for large-scale test execution.",
+            "4": "Decreases the regression testing time by 85% during bi-weekly sprints."
+          },
+          "question": "By implementing a Data-Driven Framework with Apache POI and Maven, what was the quantified impact on the testing process during the eCommerce project?",
+          "sequence": 1,
+          "rightAnswer": "3"
+        },
+        {
+          "id": "7b356746-dd5c-4219-a08a-215092cf345d",
+          "options": {
+            "1": "To automate the generation of code for the Page Object Model framework.",
+            "2": "To streamline the documentation of BRDs and the Traceability Matrix.",
+            "3": "To perform automated UI/UX consistency checks across various devices.",
+            "4": "To architect diverse edge-case scenarios for thorough software testing."
+          },
+          "question": "In the context of ensuring 100% requirement coverage for complex modules, how was the AI tool Claude utilized?",
+          "sequence": 2,
+          "rightAnswer": "4"
+        },
+        {
+          "id": "b4d5ed1f-211e-4042-aeee-8225464b57c3",
+          "options": {
+            "1": "Jenkins for CI/CD pipeline integration and Agile/Scrum for sprint delivery.",
+            "2": "Postman for RESTful API testing and GitHub for maintaining documentation.",
+            "3": "JMeter for performance testing combined with Jira for requirement tracking.",
+            "4": "Selenium WebDriver with TestNG and direct database validation using PostgreSQL."
+          },
+          "question": "Which combination of tools and methodologies was specifically used for managing the lifecycle and delivery of automated test suites?",
+          "sequence": 3,
+          "rightAnswer": "1"
+        },
+        {
+          "id": "ddb7ad93-b73d-4a5e-8701-fb524c775a1d",
+          "options": {
+            "1": "Data-driven testing, REST API validation, and manual test case development.",
+            "2": "Smoke testing, Load testing, and risk-based User Acceptance Testing (UAT).",
+            "3": "Unit Testing, System Integration Testing, and cross-browser responsiveness tests.",
+            "4": "Regression testing, Exploratory testing, and Selenium automation with Maven."
+          },
+          "question": "Which specific testing activities were performed to validate the Telecom IVR system at Xtend Technologies?",
+          "sequence": 4,
+          "rightAnswer": "2"
+        },
+        {
+          "id": "91ae8ec9-7ea3-4e5f-93d4-979b4c9540ff",
+          "options": {
+            "1": "Page Object Model (POM) with Page Factory to represent web application pages.",
+            "2": "Behavior Driven Development (BDD) to align technical tests with business goals.",
+            "3": "Continuous Integration using Jenkins to trigger automated test suite execution.",
+            "4": "Data-Driven Framework using Apache POI to manage large sets of test data."
+          },
+          "question": "What design pattern was implemented with Selenium WebDriver to create scalable and maintainable automation frameworks?",
+          "sequence": 5,
+          "rightAnswer": "1"
+        }
+      ],
+      "publishedOn": "2026-03-22T05:00:00.000Z",
+      "expiresOn": "2026-03-23T13:15:09.707Z",
+      "validity": null,
+      "originSource": "Origin test",
+      "pdf": "68f51a3c-8132-4190-bf64-22c36d0dd7ae.pdf",
+      "video": null,
+      "originalFileName": "Amitha_Sugathan_QAResume.pdf",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": true,
+      "deleted": false,
+      "createCertificate": false,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Health Bulletin"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": null
+    },
+    {
+      "id": "8e4d663e-b38e-4f65-9d92-6a9887662b91",
+      "createdAt": "2026-03-21T16:44:28.893Z",
+      "updatedAt": "2026-03-21T16:44:28.893Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "Health Ami Test1",
+      "description": "Ami Desc Test1",
+      "duration": 60000,
+      "points": 10,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdo01362bp81u3z0owd",
+      "quiz": [
+        {
+          "id": "beecb200-8b13-4614-8fd1-267fc087c902",
+          "options": {
+            "1": "Involuntary gasping and drowning due to sudden cold shock",
+            "2": "Immediate development of frostbite on exposed extremities",
+            "3": "Rapid onset of hypothermia leading to unconsciousness",
+            "4": "Sudden loss of limb movement due to restricted blood flow"
+          },
+          "question": "What is the primary physiological risk faced by a crew member who falls into extremely cold water during the first minute of immersion?",
+          "sequence": 1,
+          "rightAnswer": "1"
+        },
+        {
+          "id": "b272bd72-d8a1-443a-b2dd-664ebd35e041",
+          "options": {
+            "1": "The internal temperature must reach at least 60°C (140°F)",
+            "2": "The internal temperature must reach at least 50°C (122°F)",
+            "3": "The internal temperature must reach at least 75°C (167°F)",
+            "4": "The internal temperature must reach at least 100°C (212°F)"
+          },
+          "question": "When managing food safety in a maritime mess hall, what is the established standard for the internal cooking temperature of poultry?",
+          "sequence": 2,
+          "rightAnswer": "3"
+        },
+        {
+          "id": "72869f45-a3ea-46dd-a1a9-d82870a127a8",
+          "options": {
+            "1": "Intense hunger, increased energy levels, and extreme thirst",
+            "2": "Dry skin, uncontrollable shivering, and a bluish tint to the lips",
+            "3": "Persistent coughing, frequent sneezing, and itchy or red eyes",
+            "4": "Heavy sweating, a rapid pulse rate, and feelings of dizziness"
+          },
+          "question": "Which set of symptoms collectively indicates that a crew member is suffering from heat exhaustion while working in a high-temperature environment?",
+          "sequence": 3,
+          "rightAnswer": "4"
+        },
+        {
+          "id": "5088e26f-66a1-4130-90d1-bbea9f490336",
+          "options": {
+            "1": "Monitor the victim from the entrance for ten minutes for signs of life",
+            "2": "Raise the alarm and confirm the space is safe before attempting entry",
+            "3": "Run to the nearest galley to fetch water for the unconscious person",
+            "4": "Enter the space immediately to relocate the victim to fresh air"
+          },
+          "question": "What is the critical sequence of actions required if you discover a fellow crew member unconscious within a confined space?",
+          "sequence": 4,
+          "rightAnswer": "2"
+        },
+        {
+          "id": "4d5adf97-ca5e-4027-9606-6c42856d603e",
+          "options": {
+            "1": "It creates psychological stress linked specifically to engine vibration",
+            "2": "It results in heart conditions stemming from high sodium diets at sea",
+            "3": "It disturbs the internal 24-hour clock due to irregular work shifts",
+            "4": "It causes a unique form of motion sickness specific to engine rooms"
+          },
+          "question": "How does Circadian Rhythm Disruption specifically impact the health and performance of maritime watch-standers?",
+          "sequence": 5,
+          "rightAnswer": "3"
+        }
+      ],
+      "publishedOn": "2026-03-21T05:00:00.000Z",
+      "expiresOn": "2026-03-22T16:21:08.269Z",
+      "validity": null,
+      "originSource": "origin",
+      "pdf": "b91b6265-ed9e-4b9d-8bde-c3e604acd39d.pdf",
+      "video": null,
+      "originalFileName": "QB.pdf",
+      "forSpecificUsers": true,
+      "users": [
+        "cmdd2an240003pd1yhw2pa8mr"
+      ],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": true,
+      "deleted": false,
+      "createCertificate": true,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Health Bulletin"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": null
+    },
+    {
+      "id": "95ed9768-43fe-4ecb-a0ab-504e5871af14",
+      "createdAt": "2026-03-21T17:09:50.658Z",
+      "updatedAt": "2026-03-21T17:09:50.658Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "Health Ami Test2",
+      "description": "Desc Ami Test 3",
+      "duration": 480000,
+      "points": null,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdp01372bp8aymlpmfq",
+      "quiz": [
+        {
+          "id": "58e6da2b-8d22-44cd-aa2d-a1e4405ea04b",
+          "options": {
+            "1": "Hand sanitizer is ineffective against the structural components of norovirus.",
+            "2": "The alcohol in hand sanitizers evaporates too quickly in high-heat galleys.",
+            "3": "Sanitizers only work on bacterial pathogens rather than viral contaminants.",
+            "4": "Soap and water provide a physical removal of the virus that sanitizer lacks."
+          },
+          "question": "When addressing the spread of norovirus in a confined galley, why is frequent handwashing with soap favored over the use of hand sanitizer?",
+          "sequence": 1,
+          "rightAnswer": "4"
+        },
+        {
+          "id": "8749f76d-01c4-49a6-81b4-9f31bf8f024c",
+          "options": {
+            "1": "Localized tissue damage from immediate frostbite in the distal extremities.",
+            "2": "Loss of consciousness due to the restriction of blood flow to the cerebellum.",
+            "3": "Involuntary gasping and potential drowning due to the cold shock response.",
+            "4": "Rapid decline of core body temperature leading to stage one hypothermia."
+          },
+          "question": "What is the primary physiological risk encountered during the first sixty seconds of cold water immersion?",
+          "sequence": 2,
+          "rightAnswer": "3"
+        },
+        {
+          "id": "484c0ab8-37ca-4bb7-81c8-c45ca486414f",
+          "options": {
+            "1": "Marked shivering, peripheral cyanosis, and extremely dry epidermal tissue.",
+            "2": "Continuous sneezing, ocular irritation, and persistent non-productive cough.",
+            "3": "Elevated core temperature, cessation of sweating, and mental confusion.",
+            "4": "Profuse diaphoresis, a rapid pulse rate, and significant lightheadedness."
+          },
+          "question": "Which set of clinical indicators provides the most accurate identification of a crew member suffering from heat exhaustion?",
+          "sequence": 3,
+          "rightAnswer": "4"
+        },
+        {
+          "id": "5050a6cb-6989-4a7b-9fe5-2c423bf94f25",
+          "options": {
+            "1": "Entering the space immediately to relocate the victim to an aerated area.",
+            "2": "Locating a source of potable water to address potential victim dehydration.",
+            "3": "Observing the victim for ten minutes to determine the level of consciousness.",
+            "4": "Raising an alarm and verifying the atmospheric safety of the compartment."
+          },
+          "question": "What is the immediate procedural priority when a crew member is found unconscious in a confined maritime environment?",
+          "sequence": 4,
+          "rightAnswer": "4"
+        },
+        {
+          "id": "6cc45635-ba09-4b02-b2c5-e50499c763e2",
+          "options": {
+            "1": "It causes physical nausea similar to that experienced during heavy seas.",
+            "2": "It disturbs the internal twenty-four-hour clock due to irregular shifts.",
+            "3": "It creates an auditory synchronization issue with the ship's engine cycles.",
+            "4": "It induces cardiovascular stress linked directly to high sodium consumption."
+          },
+          "question": "How does the disruption of the circadian rhythm specifically impact a watch-stander’s operational efficacy?",
+          "sequence": 5,
+          "rightAnswer": "2"
+        },
+        {
+          "id": "4586debb-fce5-4b84-a6e6-e53104db3f67",
+          "options": {
+            "1": "To provide evidence for disciplinary actions against the involved personnel.",
+            "2": "To maintain a record of minor injuries that do not require medical attention.",
+            "3": "To identify systemic hazards and proactively prevent future major accidents.",
+            "4": "To ensure all administrative paperwork quotas are met for the voyage cycle."
+          },
+          "question": "Why is it mandatory for maritime personnel to report 'near-miss' health and safety incidents?",
+          "sequence": 6,
+          "rightAnswer": "3"
+        },
+        {
+          "id": "c21c7ff8-68a5-42ba-aba1-c6e2c515cdd1",
+          "options": {
+            "1": "A lack of dietary citrus results in a significant deficiency of Vitamin C.",
+            "2": "Insufficient exposure to ultraviolet light leads to a Vitamin D deficiency.",
+            "3": "The absence of leafy greens in ship stores causes a Vitamin K deficiency.",
+            "4": "High-stress environments deplete the body's stores of complex Vitamin B12."
+          },
+          "question": "What is the physiological basis for the supplemental vitamin requirements of crew members working in sub-deck environments?",
+          "sequence": 7,
+          "rightAnswer": "2"
+        },
+        {
+          "id": "c21c6e82-f9f9-47b5-874a-f3a4bed8e6cd",
+          "options": {
+            "1": "Irrigating the eye with water or saline for a minimum of fifteen minutes.",
+            "2": "Securing a dry sterile dressing over the eye while awaiting medical help.",
+            "3": "Applying vigorous mechanical friction to the eye to dislodge the chemical.",
+            "4": "Utilizing pharmacological eye drops from a personal first aid collection."
+          },
+          "question": "Which methodology is correct for managing the immediate risks of a chemical ocular exposure?",
+          "sequence": 8,
+          "rightAnswer": "1"
+        },
+        {
+          "id": "9686f0cc-fa31-4afc-90fe-1ba15c52af25",
+          "options": {
+            "1": "An increase in metabolic appetite coupled with unusually high energy levels.",
+            "2": "A noticeable reduction in reaction speed accompanied by increased irritability.",
+            "3": "Increased physiological walking speed and an improvement in visual acuity.",
+            "4": "Heightened levels of cognitive concentration and improved emotional state."
+          },
+          "question": "When monitoring for chronic maritime fatigue, which behavioral indicators are most indicative of early-stage onset?",
+          "sequence": 9,
+          "rightAnswer": "2"
+        },
+        {
+          "id": "1651de5f-c0f8-41b9-bdc2-0cd6e2ec3c40",
+          "options": {
+            "1": "The lack of official supervision may cause the medication to work too fast.",
+            "2": "Unintended drug interactions can impair the ability to perform safety duties.",
+            "3": "The medication might be administered too frequently, wasting ship resources.",
+            "4": "It prevents the medical department from tracking the ship's budget accurately."
+          },
+          "question": "What is the primary danger associated with crew members self-medicating without the knowledge of the Medical Officer?",
+          "sequence": 10,
+          "rightAnswer": "2"
+        }
+      ],
+      "publishedOn": "2026-03-21T05:00:00.000Z",
+      "expiresOn": "2026-03-22T16:58:19.991Z",
+      "validity": null,
+      "originSource": "test2",
+      "pdf": "04d5cb95-bafe-427d-8372-2d007a192a5a.pdf",
+      "video": null,
+      "originalFileName": "QB.pdf",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": true,
+      "deleted": false,
+      "createCertificate": true,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Marine Notices"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": null
+    },
+    {
+      "id": "832e9866-4f3a-432b-a38f-6a711576dc9f",
+      "createdAt": "2026-03-13T19:50:03.318Z",
+      "updatedAt": "2026-03-13T19:50:03.318Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "Test 13/03",
+      "description": "test",
+      "duration": 120000,
+      "points": 10,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdo01352bp8fyywt8mf",
+      "quiz": [
+        {
+          "id": "54ea6fe9-b73f-4c2c-af86-50454a815d91",
+          "options": {
+            "1": "He was recognized as the individual who achieved the first-highest performance ranking.",
+            "2": "He was recognized as the individual who achieved the third-highest performance ranking.",
+            "3": "He was recognized as a general participant without a specific numerical ranking assigned.",
+            "4": "He was recognized as the individual who achieved the second-highest performance ranking."
+          },
+          "question": "What specifically was Suraj Test's ranking among the top three performers of the fleet for the month of February 2026?",
+          "sequence": 1,
+          "rightAnswer": "1"
+        },
+        {
+          "id": "96728c3e-bafd-4824-845d-ee01a695c056",
+          "options": {
+            "1": "The recipient received a gift card valued at 50 in the local currency for their achievement.",
+            "2": "The recipient received a cash voucher valued at 100 in the local currency for their achievement.",
+            "3": "The recipient received a physical trophy valued at 100 in the local currency for their achievement.",
+            "4": "The recipient received a direct bank transfer of 200 in the local currency for their achievement."
+          },
+          "question": "Based on the provided documents, what is the exact monetary value and type of reward associated with certificate number EP000218?",
+          "sequence": 2,
+          "rightAnswer": "2"
+        },
+        {
+          "id": "9988a800-060f-4102-8ad6-9d5658c99242",
+          "options": {
+            "1": "The recipient holds the position of 2nd Officer currently assigned to the Training department.",
+            "2": "The recipient holds the position of 1st Officer currently assigned to the Logistics department.",
+            "3": "The recipient holds the position of HSEQ Manager within the Fleet Safety and Quality department.",
+            "4": "The recipient holds the position of Chief Operating Officer within the Fleet Operations department."
+          },
+          "question": "Which specific professional role and department does the award recipient represent within the organization?",
+          "sequence": 3,
+          "rightAnswer": "1"
+        },
+        {
+          "id": "7579a3d8-8d95-4ec5-9456-f1b54ea71d4a",
+          "options": {
+            "1": "The recognition was issued approximately thirty days after the conclusion of the performance month.",
+            "2": "The recognition was issued approximately twenty days after the conclusion of the performance month.",
+            "3": "The recognition was issued approximately twelve days after the conclusion of the performance month.",
+            "4": "The recognition was issued approximately five days after the conclusion of the performance month."
+          },
+          "question": "Considering the timeline presented, how much time elapsed between the end of the performance month and the issuance of the recognition?",
+          "sequence": 4,
+          "rightAnswer": "3"
+        },
+        {
+          "id": "1fd0d788-abbc-4d15-bca5-fce2e7e98bb5",
+          "options": {
+            "1": "He represents the human resources division as the Senior Director of Global Training.",
+            "2": "He represents the executive leadership of the company as the Chief Operating Officer.",
+            "3": "He represents the Health, Safety, Environment, and Quality department as the HSEQ Manager.",
+            "4": "He represents the financial department as the Chief Financial Officer for the fleet."
+          },
+          "question": "Which executive functional area is represented by the signature of Mr. Ron Clark on the official certificate?",
+          "sequence": 5,
+          "rightAnswer": "2"
+        }
+      ],
+      "publishedOn": "2026-03-13T05:00:00.000Z",
+      "expiresOn": "2026-03-14T19:39:29.847Z",
+      "validity": null,
+      "originSource": "tttt",
+      "pdf": "5fc3544a-4549-47d9-bfd3-0c8713d40bc2.pdf",
+      "video": null,
+      "originalFileName": "Certificate-TOP 3 PERFORMERS OF THE FLEET (1st)-February 2026-Suraj  Test.pdf",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": true,
+      "deleted": false,
+      "createCertificate": true,
+      "isInduction": false,
+      "autoRepublishEnabled": true,
+      "republishEveryNDays": 30,
+      "nextRepublishAt": "2026-04-12T05:00:00.000Z",
+      "originalTrainingId": null,
+      "republishUntilDate": "2026-03-13T05:00:00.000Z",
+      "trainingCategory": {
+        "categoryName": "Safety Flash"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": null
+    },
+    {
+      "id": "44f1e0b4-1c3b-4fc2-88eb-600deaac5f36",
+      "createdAt": "2026-03-12T08:50:46.890Z",
+      "updatedAt": "2026-03-12T08:50:46.890Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "Test 12-03",
+      "description": "Test",
+      "duration": 60000,
+      "points": null,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdo01352bp8fyywt8mf",
+      "quiz": [
+        {
+          "id": "742ba0f0-79b2-43fd-a9a0-12a496fd40de",
+          "options": {
+            "1": "The MNT crew primarily used visual checks and failed to integrate radar data effectively.",
+            "2": "The MNT's Chief Officer consistently communicated with the Master during heavy traffic situations.",
+            "3": "The MNT's Captain failed to call for additional lookout despite heavy traffic conditions.",
+            "4": "The MNT crew relied excessively on radar information, neglecting crucial visual checks for situational assessment."
+          },
+          "question": "Which statement accurately describes a key failing of the Mount Nova Terra (MNT) according to the 'Human Factor: Over-reliance & Lookout' root cause?",
+          "sequence": 1,
+          "rightAnswer": "4"
+        },
+        {
+          "id": "dbcd3c74-a612-42f0-aaf3-ee1d83543f7d",
+          "options": {
+            "1": "The radar's gain settings were too low, making it difficult to detect other vessels.",
+            "2": "The radar was incorrectly set to 'Ground-Stabilized', which gave a misleading sense of safety regarding the Course Over Ground (COG).",
+            "3": "The radar display refresh rate was too slow, causing a significant delay in target updates.",
+            "4": "The radar was set to 'Sea-Stabilized', providing incorrect course over ground (COG) data."
+          },
+          "question": "What was the critical error in the radar settings on the Mount Nova Terra (MNT) that contributed to the collision?",
+          "sequence": 2,
+          "rightAnswer": "2"
+        },
+        {
+          "id": "b13083ae-5a51-4aeb-a682-cc4b656f7a83",
+          "options": {
+            "1": "The Master should only be called when the Officer of the Watch (OOW) is completely certain of an impending collision.",
+            "2": "Instructions for calling the Master should be specific, not a vague \"Call me in Case Doubt.\"",
+            "3": "The Officer of the Watch (OOW) should wait until all other avoidance measures have failed before calling the Master.",
+            "4": "The instruction \"Call me in Case Doubt\" is sufficient for effective bridge management."
+          },
+          "question": "What is a crucial takeaway regarding calling the Master for assistance, as indicated in the 'Lessons Learnt & Key Actions' section?",
+          "sequence": 3,
+          "rightAnswer": "2"
+        }
+      ],
+      "publishedOn": "2026-03-12T03:30:00.000Z",
+      "expiresOn": "2026-03-13T08:49:24.039Z",
+      "validity": null,
+      "originSource": "Test",
+      "pdf": "2039a12c-5c48-43b5-80df-1e39cb6c33c3.pdf",
+      "video": null,
+      "originalFileName": "ec78d191-379c-4ba2-95c2-29dec558cd16.pdf",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": true,
+      "ranks": [
+        "clt2ujnsp716089kqk6mevyn7z",
+        "cluqnurjl10094747kqkw2ho13hi"
+      ],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": true,
+      "deleted": false,
+      "createCertificate": false,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Safety Flash"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": null
+    },
+    {
+      "id": "e474c6b6-485c-4fdd-8629-1fc164996eed",
+      "createdAt": "2026-03-06T09:58:19.749Z",
+      "updatedAt": "2026-03-06T09:58:19.749Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "Test 06-03",
+      "description": "Test",
+      "duration": 60000,
+      "points": null,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdo01352bp8fyywt8mf",
+      "quiz": [
+        {
+          "id": "c1fc2b84-6da3-42fd-afc9-19a992619c0b",
+          "options": {
+            "1": "Personnel falling onto the gangway surface during retraction.",
+            "2": "Workers falling from height, potentially leading to severe injury or fatality.",
+            "3": "Individuals being struck by moving components of the gangway.",
+            "4": "Operators failing to maintain the gangway's power system effectively."
+          },
+          "question": "Which of the following scenarios is NOT a direct risk associated with an unplanned auto-retraction of a motion compensated gangway without adequate warning?",
+          "sequence": 1,
+          "rightAnswer": "4"
+        },
+        {
+          "id": "11055b0c-e3bd-4bcd-a846-8efa884f0016",
+          "options": {
+            "1": "To record incidents for future safety audits and regulatory compliance.",
+            "2": "To provide operators with real-time data on the gangway's mechanical integrity.",
+            "3": "To activate the emergency stop button automatically and prevent any movement.",
+            "4": "To alert personnel to an imminent dangerous event, allowing them to take protective action."
+          },
+          "question": "What is the core purpose of a warning system for motion compensated gangway auto-retraction?",
+          "sequence": 2,
+          "rightAnswer": "4"
+        },
+        {
+          "id": "da7c97ec-1d22-4463-9d6b-e4b895084a35",
+          "options": {
+            "1": "They should be used exclusively by experienced operators with advanced training.",
+            "2": "They should be clearly marked with warning signs and used with extra caution.",
+            "3": "They should be periodically inspected more frequently to identify potential malfunctions.",
+            "4": "They should not be used until appropriate controls and risk reduction measures are implemented."
+          },
+          "question": "According to the document, what action should be taken regarding gangways that retract without sufficient warning for personnel?",
+          "sequence": 3,
+          "rightAnswer": "4"
+        },
+        {
+          "id": "624dbbb5-9157-4df9-93d4-3dbf7a5b89a7",
+          "options": {
+            "1": "An adequate warning uses visual alarms, while an inadequate warning uses audible alarms.",
+            "2": "An adequate warning is only necessary for new gangway installations, not existing ones.",
+            "3": "An adequate warning provides advanced notice, enabling personnel to act; an inadequate warning triggers at the moment of retraction.",
+            "4": "An adequate warning causes the gangway to stop immediately, while an inadequate warning allows continued movement."
+          },
+          "question": "Which statement best describes the difference between an adequate warning and an inadequate warning for gangway auto-retraction?",
+          "sequence": 4,
+          "rightAnswer": "3"
+        },
+        {
+          "id": "1c198788-fda9-4d00-8536-95fd7eeb7b4a",
+          "options": {
+            "1": "To implement a system where gangway usage is restricted during adverse weather conditions.",
+            "2": "To review their gangway configurations to ensure adequate warning is provided before auto-retraction.",
+            "3": "To replace all existing motion compensated gangways with newer, more advanced models immediately.",
+            "4": "To ensure that all gangway operators are certified annually by an external body."
+          },
+          "question": "What is a key responsibility of duty holders regarding their gangway arrangements, specifically concerning auto-retraction?",
+          "sequence": 5,
+          "rightAnswer": "2"
+        }
+      ],
+      "publishedOn": "2026-03-06T03:30:00.000Z",
+      "expiresOn": "2026-03-07T09:56:02.386Z",
+      "validity": null,
+      "originSource": "Test",
+      "pdf": "d4e97e92-aff1-43bc-ab91-012b1625ebdb.pdf",
+      "video": null,
+      "originalFileName": "73b9c67a-c41b-4546-a0b3-c7f278088774.pdf",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": true,
+      "deleted": false,
+      "createCertificate": false,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Safety Flash"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": null
+    },
+    {
+      "id": "78395e8b-376e-4cc7-a127-699d74385fb5",
+      "createdAt": "2026-03-02T15:32:59.986Z",
+      "updatedAt": "2026-03-17T10:45:30.904Z",
+      "createdById": "clrey5gq01704257oqkyucr2zbs",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "IMCA SF 15/25",
+      "description": "UK HSE: Motion Compensated Gangways Auto-Retraction",
+      "duration": 120000,
+      "points": 5,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdo01352bp8fyywt8mf",
+      "quiz": [
+        {
+          "id": "61765bd6-dac9-4b80-a083-085a69cb2674",
+          "options": {
+            "1": "The system must provide advanced notice that allows users enough time to reach a safe location.",
+            "2": "The system must include an automated voice message that explains the cause of the power failure.",
+            "3": "The system must use high-intensity strobe lights that activate simultaneously with the retraction.",
+            "4": "The system must trigger high-decibel audible alarms at the exact moment the gangway begins to move."
+          },
+          "question": "What is the primary requirement for a warning system to be considered effective before a motion compensated gangway auto-retracts?",
+          "sequence": 1,
+          "rightAnswer": "1"
+        },
+        {
+          "id": "7e501d18-c8d3-421f-b96c-0da9036a743d",
+          "options": {
+            "1": "The gangway operator should be replaced with a more experienced person to manage manual overrides.",
+            "2": "The gangway should only be operated during daylight hours when visibility is best for the workers.",
+            "3": "The gangway must be removed from service until suitable controls and risk reductions are implemented.",
+            "4": "The gangway can remain in use provided that all personnel wear additional fall protection equipment."
+          },
+          "question": "What action should a duty holder take if a technical review reveals that a gangway can auto-retract without sufficient warning?",
+          "sequence": 2,
+          "rightAnswer": "3"
+        },
+        {
+          "id": "bacc5aff-eb4f-462e-93a0-deed6aab17d0",
+          "options": {
+            "1": "A seasonal environmental impact study focusing on wave heights and their effect on gangway stability.",
+            "2": "A quarterly performance review of the maintenance contractors responsible for repairing the gangways.",
+            "3": "A comprehensive technical risk assessment of all operational states under which auto-retraction occurs.",
+            "4": "A financial cost-benefit analysis comparing the use of manual gangways versus motion compensated ones."
+          },
+          "question": "Which specific technical assessment is required for duty holders to understand the risks associated with gangway control systems?",
+          "sequence": 3,
+          "rightAnswer": "3"
+        },
+        {
+          "id": "bedbf6b4-94b9-422f-9f68-a3e4c9241738",
+          "options": {
+            "1": "The gangway should immediately lock in place to prevent the user from falling into the water below.",
+            "2": "The gangway should signal a ship-wide emergency alert that requires all personnel to muster at once.",
+            "3": "The gangway should automatically switch to a secondary backup power source without any alarm noise.",
+            "4": "The gangway should disconnect in a manner that does not endanger the user and provides ample time."
+          },
+          "question": "According to the good practice guidelines for Walk-to-Work (W2W) providers, what is the ideal outcome of an auto-disconnect response?",
+          "sequence": 4,
+          "rightAnswer": "4"
+        },
+        {
+          "id": "bba2508d-c5ad-4a82-b037-298c1d4852ca",
+          "options": {
+            "1": "The training of personnel on how to brace themselves for impacts while they are crossing the gangway.",
+            "2": "The speed at which personnel are required to walk when transitioning between the vessel and facility.",
+            "3": "The use of gangway operators to manually override the auto-retraction function during a system error.",
+            "4": "The method by which contractors communicate equipment failures to the principal offshore duty holder."
+          },
+          "question": "What specific human-centered operation must be rigorously risk assessed when dealing with unplanned gangway retractions?",
+          "sequence": 5,
+          "rightAnswer": "3"
+        }
+      ],
+      "publishedOn": "2026-03-02T05:00:00.000Z",
+      "expiresOn": "2026-03-03T15:28:10.983Z",
+      "validity": null,
+      "originSource": "IMCA",
+      "pdf": "73b9c67a-c41b-4546-a0b3-c7f278088774.pdf",
+      "video": null,
+      "originalFileName": "UK HSE_ Motion Compensated Gangways Auto-Retraction.pdf",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": true,
+      "companies": [
+        "cln8k9sfo8290fip8d59mnv8i"
+      ],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": true,
+      "deleted": false,
+      "createCertificate": true,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Safety Flash"
+      },
+      "createdBy": {
+        "firstName": "Rohit",
+        "name": "Rohit CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": null
+    },
+    {
+      "id": "1e3e5f0d-c620-403a-88b1-205a76b0d452",
+      "createdAt": "2026-02-21T14:46:28.617Z",
+      "updatedAt": "2026-02-21T14:46:28.617Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "21/02 ",
+      "description": "test",
+      "duration": 60000,
+      "points": 5,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdo01352bp8fyywt8mf",
+      "quiz": [
+        {
+          "id": "1ca51d99-d078-4af2-b3af-a3aa2529b37e",
+          "options": {
+            "1": "The steel plates shifted suddenly and knocked the handle upward.",
+            "2": "The lever design allowed spring-loaded tension to release sharply.",
+            "3": "The magnetic field was deactivated while under a heavy load.",
+            "4": "The locking mechanism failed due to excessive rust and corrosion."
+          },
+          "question": "What primary mechanical factor caused the operating lever of the lifting magnet to strike the crew member in the face?",
+          "sequence": 1,
+          "rightAnswer": "2"
+        },
+        {
+          "id": "d56808f0-b437-4e68-ab65-4145f37d4dd1",
+          "options": {
+            "1": "Line of fire",
+            "2": "Bypassing safety controls",
+            "3": "Safe mechanical lifting",
+            "4": "Working at heights"
+          },
+          "question": "Based on the provided safety flash, which IOGP Life Saving Rule was most directly violated during this incident?",
+          "sequence": 2,
+          "rightAnswer": "1"
+        },
+        {
+          "id": "0a05ff34-1e5e-441c-9890-9e0bbbe324ea",
+          "options": {
+            "1": "The annual inspection was performed by unqualified third parties.",
+            "2": "Staff were not trained on how to use the specific locking lever safely.",
+            "3": "Maintenance relied on user reports rather than a regular schedule.",
+            "4": "The magnet was only inspected after major mechanical breakdowns."
+          },
+          "question": "What systemic maintenance failure contributed to the lack of awareness regarding the equipment's hazards?",
+          "sequence": 3,
+          "rightAnswer": "3"
+        },
+        {
+          "id": "84bf0162-ccd6-40e0-8210-a92bbea92fb0",
+          "options": {
+            "1": "The missing safety guard on the recoiling lever.",
+            "2": "The faded caution sticker on the magnet body.",
+            "3": "The lack of floor markings around the magnet.",
+            "4": "The red indicator light on the locking mechanism."
+          },
+          "question": "Which visual indicator, shown in the provided images, failed to provide adequate warning to the crew member?",
+          "sequence": 4,
+          "rightAnswer": "2"
+        },
+        {
+          "id": "0b3de08e-476e-406f-b77e-b54c8f377129",
+          "options": {
+            "1": "Assess if the equipment has been sterilized for the current environment.",
+            "2": "Evaluate if the tool is the most suitable for the job on that occasion.",
+            "3": "Verify if the equipment is the newest model available on the market.",
+            "4": "Determine if the equipment is the most efficient option for speed."
+          },
+          "question": "What critical evaluation should be performed before starting a task to prevent using inappropriate equipment, as suggested in the recommendation?",
+          "sequence": 5,
+          "rightAnswer": "2"
+        }
+      ],
+      "publishedOn": "2026-02-21T05:00:00.000Z",
+      "expiresOn": "2026-02-22T14:44:35.441Z",
+      "validity": null,
+      "originSource": "good",
+      "pdf": "30b65231-1ec3-4bd4-a573-ff2a155836d0.pdf",
+      "video": null,
+      "originalFileName": "Injury sustained while operating steel lifting magnet.pdf",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": true,
+      "deleted": false,
+      "createCertificate": true,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Safety Flash"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": null
+    },
+    {
+      "id": "a8337979-48c6-4c27-8f19-4670a07d1054",
+      "createdAt": "2026-02-19T03:26:22.384Z",
+      "updatedAt": "2026-02-19T03:26:22.384Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "19/02",
+      "description": "test",
+      "duration": 60000,
+      "points": 4,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdo01362bp81u3z0owd",
+      "quiz": [
+        {
+          "id": "df45bc36-b0f8-40bc-8a64-486ad50b0576",
+          "options": {
+            "1": "Annual Fleet Performance Award",
+            "2": "Vessel Safety Excellence Award",
+            "3": "Ship of the Month Recognition",
+            "4": "Master Mariner Merit Certificate"
+          },
+          "question": "What award was specifically granted to the vessel Pannotia according to the provided documents?",
+          "sequence": 1,
+          "rightAnswer": "3"
+        },
+        {
+          "id": "59c3220d-9f39-4a63-94bc-23e139fc3431",
+          "options": {
+            "1": "100 units of currency",
+            "2": "500 units of currency",
+            "3": "250 units of currency",
+            "4": "1000 units of currency"
+          },
+          "question": "Regarding the financial reward accompanying this recognition, what is the value of the cash voucher provided?",
+          "sequence": 2,
+          "rightAnswer": "2"
+        },
+        {
+          "id": "dbc429d3-01d9-41c6-9f1e-bc38b56cd510",
+          "options": {
+            "1": "Officer Ante Curac",
+            "2": "Chief Mubarak Ali",
+            "3": "Engr. Nedal Ali Abwd",
+            "4": "Captain Ron Clark"
+          },
+          "question": "Who is the individual listed as 'Master' on the certificate and voucher for the vessel Pannotia?",
+          "sequence": 3,
+          "rightAnswer": "1"
+        },
+        {
+          "id": "51bb25bd-431d-491a-82cf-7f41f5e2509d",
+          "options": {
+            "1": "Human Resources Division",
+            "2": "Fleet Technical Support",
+            "3": "Health, Safety, Environment, and Quality",
+            "4": "Operations and Logistics"
+          },
+          "question": "Based on the signatures on the Certificate of Recognition, which department does Nedal Ali Abwd manage?",
+          "sequence": 4,
+          "rightAnswer": "3"
+        },
+        {
+          "id": "c980d150-d4f1-46b7-9e72-5cac9bbebe75",
+          "options": {
+            "1": "It was issued exactly thirty days before the award month.",
+            "2": "It was issued on the first day of the award month.",
+            "3": "It was issued one full year after the award month ended.",
+            "4": "It was issued roughly two weeks after the award month."
+          },
+          "question": "What is the timeline relationship between the award month and the date the certificate was officially given?",
+          "sequence": 5,
+          "rightAnswer": "4"
+        }
+      ],
+      "publishedOn": "2026-02-19T05:00:00.000Z",
+      "expiresOn": "2026-02-20T03:24:51.404Z",
+      "validity": null,
+      "originSource": "test",
+      "pdf": "488c1239-245e-4aac-80b9-36600ffd4d55.pdf",
+      "video": null,
+      "originalFileName": "Certificate-SHIP OF THE MONTH-January 2026-Ante Curac.pdf",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": true,
+      "deleted": false,
+      "createCertificate": true,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Health Bulletin"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": null
+    },
+    {
+      "id": "f19b600c-273d-4d08-8c7f-89b17389ee68",
+      "createdAt": "2026-02-17T08:56:20.701Z",
+      "updatedAt": "2026-02-17T09:12:36.917Z",
+      "createdById": "clrey5gq01704257oqkyucr2zbs",
+      "updatedById": "clrey5gq01704257oqkyucr2zbs",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "IMCA SF 14/25-2",
+      "description": "Injury sustained while operating steel lifting magnet",
+      "duration": 60000,
+      "points": 5,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdo01352bp8fyywt8mf",
+      "quiz": [
+        {
+          "id": "2a0241d4-88a5-404e-9562-6bc507d3695a",
+          "options": {
+            "1": "The excessive weight of the steel plates being transferred",
+            "2": "A sudden failure in the magnet's internal magnetic grip",
+            "3": "The release of stored energy from spring-loaded tension",
+            "4": "A hydraulic surge caused by an incorrect adjustment speed"
+          },
+          "question": "What was the primary mechanical cause for the lever's sudden recoil that led to the facial injury?",
+          "sequence": 1,
+          "rightAnswer": "3"
+        },
+        {
+          "id": "61ceea8a-2662-402a-8086-f1a11cca8bcb",
+          "options": {
+            "1": "Lack of annual inspections by third-party safety auditors",
+            "2": "The absence of any formal safety training for new employees",
+            "3": "Failure to provide personal protective headgear to the crew",
+            "4": "Relying only on user reports rather than scheduled upkeep"
+          },
+          "question": "Which specific failing in the maintenance program contributed to the occurrence of this repeat incident?",
+          "sequence": 2,
+          "rightAnswer": "4"
+        },
+        {
+          "id": "8cc93bcd-3d2c-4f97-a5b3-86aec00817f9",
+          "options": {
+            "1": "They became illegible after being placed following a past event",
+            "2": "The stickers were required for the magnet to be legally certified",
+            "3": "The crew had recently been trained to ignore old warning signages",
+            "4": "The stickers were the only way to identify the machine model"
+          },
+          "question": "Regarding the 'faded sticker' shown in the images, why was this considered a critical safety management failure?",
+          "sequence": 3,
+          "rightAnswer": "1"
+        },
+        {
+          "id": "f74ff7ff-6b12-439c-88ce-5c8ecf7234c9",
+          "options": {
+            "1": "Safe mechanical lifting",
+            "2": "Working at heights",
+            "3": "Bypassing safety controls",
+            "4": "Line of fire"
+          },
+          "question": "Which IOGP Life Saving Rule is most directly applicable to an injury caused by a recoiling spring-loaded lever?",
+          "sequence": 4,
+          "rightAnswer": "4"
+        },
+        {
+          "id": "bceeceba-07cf-48d0-9269-8143696aac14",
+          "options": {
+            "1": "Always use lifting magnets regardless of the specific task layout",
+            "2": "Prioritize speed and efficiency over secondary ergonomic factors",
+            "3": "Evaluate if the tool is the most appropriate for that specific job",
+            "4": "Replace all manual levers with automated remote control systems"
+          },
+          "question": "Following the investigation, what is recommended regarding the selection of tools for transferring steel plates?",
+          "sequence": 5,
+          "rightAnswer": "3"
+        }
+      ],
+      "publishedOn": "2026-02-17T05:00:00.000Z",
+      "expiresOn": "2026-02-18T08:50:48.758Z",
+      "validity": null,
+      "originSource": "IMCA",
+      "pdf": "c4ec5bfb-8a05-4c3a-9400-fb18e9472e2a.pdf",
+      "video": null,
+      "originalFileName": "Injury sustained while operating steel lifting magnet.pdf",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": true,
+      "companies": [
+        "clywkcfdy93165zvp8q93qcox7",
+        "clzau2w9b108803ep8wo5onev4",
+        "clzgl8gen235323ep8qavjfbtr",
+        "clw7dhars51290ykp82q1xvoeq",
+        "cmgkgzizr0000rzs7oshjceog",
+        "cm8poc926129396jwp2xtrn2ata",
+        "clxwzwve719431zvp80rjz2fm2",
+        "cm2abvfe368272gcp89fk2a5xg",
+        "cmf2l27ep0000rrw95zlplb9e",
+        "cm7oqpmny43935jwp2pwu4l1bh",
+        "cln8k9sfo8290fip8d59mnv8i",
+        "ckt2g3vvy32331uqplgkdbac9"
+      ],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": true,
+      "deleted": false,
+      "createCertificate": true,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Safety Flash"
+      },
+      "createdBy": {
+        "firstName": "Rohit",
+        "name": "Rohit CA"
+      },
+      "updatedBy": {
+        "firstName": "Rohit",
+        "name": "Rohit CA"
+      },
+      "fileCompressionStatus": null
+    },
+    {
+      "id": "8ff0516c-190f-4752-830f-17f8c90ec4be",
+      "createdAt": "2026-02-16T06:09:01.748Z",
+      "updatedAt": "2026-02-26T14:45:43.849Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "test/16/02",
+      "description": "test",
+      "duration": 60000,
+      "points": null,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdp01402bp8smjdvlwi",
+      "quiz": [
+        {
+          "id": "4abeb81c-5093-466d-98b2-9b92f26356bb",
+          "options": {
+            "1": "test",
+            "2": "correct",
+            "3": "wrong",
+            "4": "wrong"
+          },
+          "question": "test",
+          "sequence": 1,
+          "rightAnswer": "2"
+        }
+      ],
+      "publishedOn": "2026-02-16T05:00:00.000Z",
+      "expiresOn": "2026-02-17T06:08:07.236Z",
+      "validity": null,
+      "originSource": "test",
+      "pdf": "c540b2ac-f23f-4e00-934d-11fa52013879.pdf",
+      "video": null,
+      "originalFileName": "Head Injury in Engine Room.pdf",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": true,
+      "deleted": false,
+      "createCertificate": true,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Others"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": null
+    },
+    {
+      "id": "b6467f0d-3c09-49d5-b415-60fc46ad85a3",
+      "createdAt": "2026-02-09T05:49:12.339Z",
+      "updatedAt": "2026-02-09T05:49:12.339Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "EPS",
+      "description": "test",
+      "duration": 60000,
+      "points": 1,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdp01392bp8j3zsasdc",
+      "quiz": [],
+      "publishedOn": "2026-02-09T05:00:00.000Z",
+      "expiresOn": "2026-02-10T05:48:33.424Z",
+      "validity": null,
+      "originSource": "test",
+      "pdf": "ad247dc6-1173-4995-9426-2c52f4bd45f6.pdf",
+      "video": null,
+      "originalFileName": "Head Injury in Engine Room.pdf",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": false,
+      "deleted": false,
+      "createCertificate": true,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Marine Standards"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": null
+    },
+    {
+      "id": "8ed7fd32-8eb3-4910-abe4-e068130143df",
+      "createdAt": "2026-02-09T05:43:40.757Z",
+      "updatedAt": "2026-02-26T14:46:20.632Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "Last Training ",
+      "description": "test",
+      "duration": 60000,
+      "points": 3,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdp01382bp8iu29x0dy",
+      "quiz": [
+        {
+          "id": "59ea94ae-5d11-4328-9d94-6a19c36dad76",
+          "options": {
+            "1": "test",
+            "2": "correct",
+            "3": "wrong",
+            "4": "wrong"
+          },
+          "question": "test",
+          "sequence": 1,
+          "rightAnswer": "2"
+        }
+      ],
+      "publishedOn": "2026-02-09T05:00:00.000Z",
+      "expiresOn": "2026-02-10T05:37:30.771Z",
+      "validity": null,
+      "originSource": "test",
+      "pdf": "bf87364c-a05b-408e-97aa-b94921174d4b.pdf",
+      "video": null,
+      "originalFileName": "Certificate-SHIP OF THE MONTH-December 2025-SHANMUGANAND  KUPPAN.pdf",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": true,
+      "deleted": false,
+      "createCertificate": false,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "HSE Campaigns"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": null
+    },
+    {
+      "id": "14860bf7-009b-47a1-bb59-8fbace012b37",
+      "createdAt": "2026-02-09T08:37:19.950Z",
+      "updatedAt": "2026-02-09T08:37:19.950Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "safety training ",
+      "description": "test",
+      "duration": 60000,
+      "points": 2,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdp01372bp8aymlpmfq",
+      "quiz": [],
+      "publishedOn": "2026-02-09T05:00:00.000Z",
+      "expiresOn": "2026-02-10T08:30:43.316Z",
+      "validity": null,
+      "originSource": "tess5",
+      "pdf": "4f1eb4cd-a3a2-47bd-a463-2628d0dec286.pdf",
+      "video": null,
+      "originalFileName": "Certificate-TOP 3 PERFORMERS OF THE FLEET (1st)-December 2025-SANTHOSH CHIDIPILLI.pdf",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": false,
+      "deleted": false,
+      "createCertificate": false,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Marine Notices"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": null
+    },
+    {
+      "id": "9c503fc1-b783-41f4-a1a4-d37f8558cef6",
+      "createdAt": "2026-02-09T05:32:52.118Z",
+      "updatedAt": "2026-02-09T05:32:52.118Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "Video ",
+      "description": "Testing ",
+      "duration": 60000,
+      "points": 2,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdp01392bp8j3zsasdc",
+      "quiz": [],
+      "publishedOn": "2026-02-09T05:00:00.000Z",
+      "expiresOn": "2026-02-10T05:32:24.355Z",
+      "validity": null,
+      "originSource": "5",
+      "pdf": null,
+      "video": "df8513c7-6e96-4168-9eb4-e309661793fb.mp4",
+      "originalFileName": "WhatsApp Video 2026-02-08 at 14.00.01.mp4",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": false,
+      "deleted": false,
+      "createCertificate": false,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Marine Standards"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": {
+        "id": "cmleqk11s0kjkrzzilth93gb5",
+        "createdAt": "2026-02-09T05:32:50.128Z",
+        "updatedAt": "2026-02-09T05:32:53.770Z",
+        "key": "df8513c7-6e96-4168-9eb4-e309661793fb.mp4",
+        "compressionStatus": "COMPLETED",
+        "published": true,
+        "trainingId": "9c503fc1-b783-41f4-a1a4-d37f8558cef6",
+        "createdById": null,
+        "updatedById": null
+      }
+    },
+    {
+      "id": "2f5df87c-7422-4cfe-855d-845ba5a533c7",
+      "createdAt": "2026-02-06T06:15:36.442Z",
+      "updatedAt": "2026-02-06T06:15:36.442Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "Test 1 ",
+      "description": "test 1",
+      "duration": 60000,
+      "points": 2,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdo01352bp8fyywt8mf",
+      "quiz": [],
+      "publishedOn": "2026-02-06T05:00:00.000Z",
+      "expiresOn": "2026-02-07T06:14:22.448Z",
+      "validity": null,
+      "originSource": "test 1",
+      "pdf": "feef19d7-0a7d-4d64-ab0a-ff11d1107fa6.pdf",
+      "video": null,
+      "originalFileName": "traning.pdf",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": false,
+      "deleted": false,
+      "createCertificate": false,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Safety Flash"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": null
+    },
+    {
+      "id": "96f3de5a-2083-42f1-9100-cada711071e0",
+      "createdAt": "2026-02-06T04:42:32.179Z",
+      "updatedAt": "2026-02-06T04:42:32.179Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "TEST OFFLINE TRANING",
+      "description": "TEST OFFLINE TRANING",
+      "duration": 60000,
+      "points": 2,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdo01352bp8fyywt8mf",
+      "quiz": [
+        {
+          "id": "bec8b5d4-d52b-4454-9b4d-064fb17b4002",
+          "options": {
+            "1": "A sprained ankle injury",
+            "2": "A head laceration injury",
+            "3": "A severe burn injury",
+            "4": "A fractured hand injury"
+          },
+          "question": "What type of injury did the Chief Engineer sustain in the engine room?",
+          "sequence": 1,
+          "rightAnswer": "2"
+        },
+        {
+          "id": "e6864a06-ef51-4519-94ea-2b8cc98d6cfa",
+          "options": {
+            "1": "A lighting protection grille rod",
+            "2": "A control panel cover",
+            "3": "A heavy-duty hook",
+            "4": "A bulkhead fitting"
+          },
+          "question": "The injury occurred when the Chief Engineer struck their head on the sharp edge of which item?",
+          "sequence": 2,
+          "rightAnswer": "1"
+        },
+        {
+          "id": "3ed2eb66-30c0-42b2-ba2f-a69f17d0fdb8",
+          "options": {
+            "1": "188 cm above deck",
+            "2": "168 cm above deck",
+            "3": "150 cm above deck",
+            "4": "195 cm above deck"
+          },
+          "question": "What was the approximate height of the lighting protection grille that posed a physical hazard in the engine room?",
+          "sequence": 3,
+          "rightAnswer": "2"
+        },
+        {
+          "id": "44fdb0c8-7e0e-4cb7-8eb9-9e47dd1cd40a",
+          "options": {
+            "1": "Safety helmet",
+            "2": "Safety goggles",
+            "3": "Steel-toed boots",
+            "4": "Chemical-resistant gloves"
+          },
+          "question": "Which piece of adequate PPE was not worn at the time of the impact, increasing the severity of the injury?",
+          "sequence": 4,
+          "rightAnswer": "1"
+        },
+        {
+          "id": "8cdc2acc-e9b9-40d8-ad05-40b17c1c1f7c",
+          "options": {
+            "1": "Restricting access to the engine room at all times",
+            "2": "Considering a hazard hunt to identify snagging points",
+            "3": "Increasing the ship's speed",
+            "4": "Painting all equipment blue"
+          },
+          "question": "What is one suggested action in the 'Learning' section to prevent similar head injuries?",
+          "sequence": 5,
+          "rightAnswer": "2"
+        }
+      ],
+      "publishedOn": "2026-02-06T05:00:00.000Z",
+      "expiresOn": "2026-02-07T04:41:09.233Z",
+      "validity": null,
+      "originSource": "TETS ",
+      "pdf": "57a70917-e29f-4bcc-869f-64bbc134a665.pdf",
+      "video": null,
+      "originalFileName": "traning.pdf",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": true,
+      "deleted": false,
+      "createCertificate": false,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Safety Flash"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": null
+    },
+    {
+      "id": "f6e9e516-ff28-41a9-b78a-83d13600a2bc",
+      "createdAt": "2026-01-23T10:46:51.823Z",
+      "updatedAt": "2026-01-23T11:14:01.159Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "test 23/1",
+      "description": "test",
+      "duration": 60000,
+      "points": 2,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdo01352bp8fyywt8mf",
+      "quiz": [
+        {
+          "id": "5711b0ff-881e-4eec-bff9-0ab9d6cb5f50",
+          "options": {
+            "1": "Maintaining continuous radio communication with all five platforms for three days.",
+            "2": "Strict adherence to a no-mobile-device policy used by the bridge crew during duty.",
+            "3": "Implementing a rotating watch schedule to ensure adequate rest for all officers.",
+            "4": "Consistently adjusting the vessel's positioning using advanced dynamic systems."
+          },
+          "question": "The observed \"very vigilant watch practices\" during the complex offshore operation primarily involved which crew behavior?",
+          "sequence": 1,
+          "rightAnswer": "2"
+        },
+        {
+          "id": "424841ae-1c0e-4364-8b07-8251d2c74f30",
+          "options": {
+            "1": "Avoiding the use of personal communication devices while performing bridge duties.",
+            "2": "Crew members actively utilizing personal devices to monitor operational parameters.",
+            "3": "The complete discontinuation of all non-essential logging and navigational record keeping.",
+            "4": "Increasing the number of Officers of the Watch simultaneously on duty."
+          },
+          "question": "What critical element of maintaining situational awareness and preventing distractions was highlighted as a positive practice in this safety flash?",
+          "sequence": 2,
+          "rightAnswer": "1"
+        },
+        {
+          "id": "e475871b-ec3e-41b0-9ee8-fccd3a075cd3",
+          "options": {
+            "1": "To classify all operational defects within a company according to government standards and reporting.",
+            "2": "To provide highly detailed, confidential data specifically for insurance and liability claims investigation.",
+            "3": "To generate mandatory regulatory guidelines and legal documentation for vessel audits.",
+            "4": "To summarize key safety matters and incidents so that lessons can be easily learnt across the industry."
+          },
+          "question": "What is the primary function of IMCA Safety Flashes in the context of the offshore industry?",
+          "sequence": 3,
+          "rightAnswer": "4"
+        },
+        {
+          "id": "38914ead-d33f-4ef0-94fb-0185deb102a6",
+          "options": {
+            "1": "Enforcing the mandatory immediate implementation of all recommendations provided in the flashes.",
+            "2": "The industry actively sharing relevant safety information regarding incidents and safety matters.",
+            "3": "Ensuring all shared information is fully verified by multiple independent third-party auditors.",
+            "4": "Issuing legal statements that protect individual crew members from all liabilities."
+          },
+          "question": "The effectiveness of the IMCA Safety Flash system relies heavily on which key action from the industry?",
+          "sequence": 4,
+          "rightAnswer": "2"
+        },
+        {
+          "id": "d1daeedd-479d-4974-8ebe-f290e714b458",
+          "options": {
+            "1": "International Safety Management (ISM) Code classifications.",
+            "2": "Global Offshore Safety and Liability Standards (GOSLS).",
+            "3": "IOGP's Life Saving Rules.",
+            "4": "International Maritime Organization's (IMO) Incident Prevention Guidelines."
+          },
+          "question": "What framework is used to classify safety incidents summarized in the IMCA Safety Flashes, as specified in the document?",
+          "sequence": 5,
+          "rightAnswer": "3"
+        }
+      ],
+      "publishedOn": "2026-01-23T05:00:00.000Z",
+      "expiresOn": "2026-01-24T10:45:34.871Z",
+      "validity": null,
+      "originSource": "test ",
+      "pdf": "04334e16-afe2-4e2a-b32a-b5f2c0997c58.pdf",
+      "video": null,
+      "originalFileName": "Positive _ vigilant watch practices.pdf",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": true,
+      "deleted": false,
+      "createCertificate": true,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Safety Flash"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": null
+    },
+    {
+      "id": "b5694ba7-00d2-4f40-a412-aefc20da2959",
+      "createdAt": "2026-01-23T11:12:55.684Z",
+      "updatedAt": "2026-01-23T11:12:55.684Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "Video Training ",
+      "description": "Video",
+      "duration": 300000,
+      "points": 2,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdo01352bp8fyywt8mf",
+      "quiz": [
+        {
+          "id": "8e2e14bc-b97f-449c-9531-f4ec8b8dab94",
+          "options": {
+            "1": "correct",
+            "2": "wrong",
+            "3": "wrong ",
+            "4": "wrong"
+          },
+          "question": "test",
+          "sequence": 1,
+          "rightAnswer": "1"
+        }
+      ],
+      "publishedOn": "2026-01-23T05:00:00.000Z",
+      "expiresOn": "2026-01-24T11:11:11.298Z",
+      "validity": null,
+      "originSource": "test",
+      "pdf": null,
+      "video": "870e805f-720e-4a6a-93ee-d30a8dec48de.mp4",
+      "originalFileName": "ce0226b5-e084-4171-b997-d8354b3ee663.mp4",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": true,
+      "deleted": false,
+      "createCertificate": true,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Safety Flash"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": {
+        "id": "cmkqs7m8a0ksyrzdp7fasygku",
+        "createdAt": "2026-01-23T11:12:42.059Z",
+        "updatedAt": "2026-01-23T11:12:55.715Z",
+        "key": "870e805f-720e-4a6a-93ee-d30a8dec48de.mp4",
+        "compressionStatus": "IN-PROGRESS",
+        "published": true,
+        "trainingId": "b5694ba7-00d2-4f40-a412-aefc20da2959",
+        "createdById": null,
+        "updatedById": null
+      }
+    },
+    {
+      "id": "d3953a69-24f2-460c-ba23-e5bee3925d50",
+      "createdAt": "2026-01-17T20:28:53.280Z",
+      "updatedAt": "2026-01-17T20:28:53.280Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "TESET ",
+      "description": "TESSTT",
+      "duration": 300000,
+      "points": 5,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdo01352bp8fyywt8mf",
+      "quiz": [
+        {
+          "id": "90edc2ae-30e7-4b17-b2f8-600c203670d9",
+          "options": {
+            "1": "The pallet's position made a clean lift impossible and the high center of gravity made the load unstable, causing it to topple.",
+            "2": "The load was secured with chains, causing entanglement during the lifting process.",
+            "3": "The load was heavier than the forklift's capacity for safe offloading on uneven terrain.",
+            "4": "The flatbed truck was parked on a severe incline, which shifted the load's center of gravity unexpectedly."
+          },
+          "question": "What primary failure in load preparation and positioning directly contributed to the 500kg pallet dropping from the flatbed truck?",
+          "sequence": 1,
+          "rightAnswer": "1"
+        },
+        {
+          "id": "6958108e-84e0-4aa6-a1f6-4e75e7d3ee27",
+          "options": {
+            "1": "Maintaining awareness of the 'Line of fire' safety zone.",
+            "2": "Driving safely and adhering to local speed limits.",
+            "3": "Safe isolation of energy sources.",
+            "4": "Working effectively at heights safety regulations."
+          },
+          "question": "The incident involved a narrow miss where the truck driver was almost struck by the falling 500kg pallet. Which of the IOGP Life Saving Rules was potentially violated by the worker's action and positioning?",
+          "sequence": 2,
+          "rightAnswer": "1"
+        },
+        {
+          "id": "7f64a983-e913-4778-9286-76ca14282f39",
+          "options": {
+            "1": "The operator attempted to lift two pallets at the same time instead of one after the other.",
+            "2": "The operator did not utilize the correct hoisting accessories suitable for the 500kg load.",
+            "3": "The operator failed to stop the job immediately after the load began to wobble from initial contact.",
+            "4": "The operator conducted the lifting while the truck driver was actively walking around the operational area."
+          },
+          "question": "Which procedural failure by the forklift truck operator exacerbated the incident, turning a potential wobble into a dropped load?",
+          "sequence": 3,
+          "rightAnswer": "3"
+        },
+        {
+          "id": "7d6469c9-9e8e-420a-ad45-fb2d2e4005b0",
+          "options": {
+            "1": "Implementing a new policy that bans the transport of multiple pallets stacked against each other on all flatbed trucks.",
+            "2": "Requiring all suppliers to provide detailed pre-assessment weight certificates for every cargo shipment delivered.",
+            "3": "Mandating that suppliers use only company-approved logistics partners for transporting high-risk cargo materials.",
+            "4": "Ensuring suppliers pack and deliver cargo and loads in a manner specifically designed for safer handling and unloading."
+          },
+          "question": "The company revised its procedures for 'Safe Use of Forklift Trucks and Mobile Elevating Work Platforms' following the incident. In addition to this, what major action was identified as necessary regarding suppliers to prevent recurrence?",
+          "sequence": 4,
+          "rightAnswer": "4"
+        },
+        {
+          "id": "34b68df8-2f5a-4d2f-be59-353a7ac2967f",
+          "options": {
+            "1": "It controls personnel movement in the lifting area, preventing workers from entering the 'Line of fire' or other hazardous zones.",
+            "2": "It verifies the load weight matches the capacity limits of both the crane and the forklift truck.",
+            "3": "It helps the forklift operator determine the quickest route to securely store the palletized materials.",
+            "4": "It ensures the delivery driver receives the financial documentation required before the cargo is officially handed over."
+          },
+          "question": "A contributing factor to the incident was 'Lack of communication/instruction to delivery driver on site.' Why is effective communication crucial during mechanical lifting operations like this offloading process?",
+          "sequence": 5,
+          "rightAnswer": "1"
+        }
+      ],
+      "publishedOn": "2026-01-18T05:00:00.000Z",
+      "expiresOn": "2026-01-18T20:27:28.372Z",
+      "validity": null,
+      "originSource": "SA",
+      "pdf": "4e895a20-52d9-4d77-ae78-4bb25eaa2bb4.pdf",
+      "video": null,
+      "originalFileName": "Dropped pallet during forklift operation (1).pdf",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": true,
+      "deleted": false,
+      "createCertificate": false,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Safety Flash"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": null
+    },
+    {
+      "id": "62499a08-53c5-48be-9ec4-5c118b4fcb96",
+      "createdAt": "2026-01-15T05:20:36.611Z",
+      "updatedAt": "2026-01-15T05:20:36.611Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "tet",
+      "description": "tes",
+      "duration": 300000,
+      "points": null,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdo01352bp8fyywt8mf",
+      "quiz": [],
+      "publishedOn": "2026-01-15T05:00:00.000Z",
+      "expiresOn": "2026-01-16T05:19:16.967Z",
+      "validity": null,
+      "originSource": "test",
+      "pdf": null,
+      "video": "ce0226b5-e084-4171-b997-d8354b3ee663.mp4",
+      "originalFileName": "dfe27922-8bfd-4dff-993f-99ccdd85c42f.mp4",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": false,
+      "deleted": false,
+      "createCertificate": false,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Safety Flash"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": {
+        "id": "cmkf03qlp0698rzp39h6dngmz",
+        "createdAt": "2026-01-15T05:20:23.917Z",
+        "updatedAt": "2026-01-15T05:20:40.868Z",
+        "key": "ce0226b5-e084-4171-b997-d8354b3ee663.mp4",
+        "compressionStatus": "FAILED",
+        "published": true,
+        "trainingId": "62499a08-53c5-48be-9ec4-5c118b4fcb96",
+        "createdById": null,
+        "updatedById": null
+      }
+    },
+    {
+      "id": "cmk4rt7c90a3urzemgmyml615",
+      "createdAt": "2026-01-08T01:30:33.705Z",
+      "updatedAt": "2026-01-08T01:30:33.705Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "test 11 (Republished 08-Jan-2026)",
+      "description": "test",
+      "duration": 60000,
+      "points": 1,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdo01352bp8fyywt8mf",
+      "quiz": [
+        {
+          "id": "6e24fd78-8f4d-49fa-87ed-98602a3f64a0",
+          "options": {
+            "1": "Johannes Gutenberg first used the dummy text to test his early printing press.",
+            "2": "An unknown printer took a galley of type and purposefully mixed it up.",
+            "3": "It was translated and adopted from an ancient book of philosophical passages.",
+            "4": "A new printing guild standardized it for universal use in all European shops."
+          },
+          "question": "What key historical action led to the initial use of Lorem Ipsum as a type specimen book in the 1500s?",
+          "sequence": 1,
+          "rightAnswer": "2"
+        },
+        {
+          "id": "9d482afd-9812-40c4-882d-498edfa9f135",
+          "options": {
+            "1": "The development of highly advanced digital color calibration systems.",
+            "2": "The industry's comprehensive leap into electronic typesetting methods.",
+            "3": "The widespread implementation of screen printing techniques.",
+            "4": "The introduction of mass-produced, high-speed phototypesetting."
+          },
+          "question": "Which major shift in publication technology did Lorem Ipsum endure while managing to remain entirely unchanged in its essential form?",
+          "sequence": 2,
+          "rightAnswer": "2"
+        },
+        {
+          "id": "e0efaadf-f51d-4357-b2f4-5d4f1946d037",
+          "options": {
+            "1": "The official adoption by major newspapers for standardized layout mock-ups.",
+            "2": "The inclusion in the first generation of accessible home computers.",
+            "3": "The release of the Aldus PageMaker desktop publishing software program.",
+            "4": "The distribution of Letraset sheets containing various text passages."
+          },
+          "question": "What specific product led to the initial modern popularization of Lorem Ipsum passages during the 1960s?",
+          "sequence": 3,
+          "rightAnswer": "4"
+        },
+        {
+          "id": "b990fce7-3445-4cfd-8e78-28ee38a8b730",
+          "options": {
+            "1": "It functions as the industry's standardized, structure-holding dummy text.",
+            "2": "It provides a comprehensive sample of all available Latin characters and fonts.",
+            "3": "It serves as the historical documentation for the 1500s printing industry.",
+            "4": "It is an archaic Latin teaching tool for modern typography apprentices."
+          },
+          "question": "What is the primary role of Lorem Ipsum within the fields of printing and typesetting?",
+          "sequence": 4,
+          "rightAnswer": "1"
+        },
+        {
+          "id": "09e523e5-dc30-4c7a-8af7-6f3bb9c645be",
+          "options": {
+            "1": "Macromedia FreeHand, used extensively for vector graphics design work.",
+            "2": "Aldus PageMaker, a significant early desktop publishing software.",
+            "3": "Adobe InDesign, a widely used layout and page design application.",
+            "4": "QuarkXPress, historically dominant software for magazine production."
+          },
+          "question": "Which software is mentioned as recently popularizing Lorem Ipsum by including versions of the text?",
+          "sequence": 5,
+          "rightAnswer": "2"
+        }
+      ],
+      "publishedOn": "2026-01-08T01:30:33.701Z",
+      "expiresOn": "2026-01-09T01:30:33.701Z",
+      "validity": null,
+      "originSource": "test",
+      "pdf": "6d0e548a-21eb-434e-909e-ffae4eeac475.pdf",
+      "video": null,
+      "originalFileName": "sample-pdf-file.pdf",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": false,
+      "deleted": false,
+      "createCertificate": false,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": null,
+      "nextRepublishAt": null,
+      "originalTrainingId": "0e400e63-39f1-48aa-b673-c52a840430bb",
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Safety Flash"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": null
+    },
+    {
+      "id": "bbc5232e-e9fb-41b2-8110-99927a8864ab",
+      "createdAt": "2025-12-31T05:57:26.912Z",
+      "updatedAt": "2025-12-31T06:58:09.408Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "Phishing Simulation & Awareness Training",
+      "description": "Cyber Security training",
+      "duration": 60000,
+      "points": null,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdo01352bp8fyywt8mf",
+      "quiz": [
+        {
+          "id": "da553b0c-fe3e-44b5-afda-86913b3e483d",
+          "options": {
+            "1": "The specialized Simulation and Awareness Training guidelines documentation.",
+            "2": "The documentation stipulated by the BIMCO Cyber Guidelines v5 (2024) regarding compliance.",
+            "3": "The ship's mandatory Emergency Response Plan (ERP) for immediate security breaches.",
+            "4": "Test"
+          },
+          "question": "International Maritime Organization (IMO) and MPA Singapore require robust cyber risk management systems to be integrated into which specific organizational framework?",
+          "sequence": 1,
+          "rightAnswer": "4"
+        },
+        {
+          "id": "25a85f04-9f71-4418-b413-ed1f4e1fb1db",
+          "options": {
+            "1": "Operational Disruption, severely impacting the supply chain through physical system interference.",
+            "2": "Data Theft and Espionage, compromising confidential commercial data and crew information.",
+            "3": "Ransomware Attack, encrypting all critical IT and OT systems across the fleet simultaneously.",
+            "4": "Lateral Movement, allowing the attacker to establish persistence within the network environment."
+          },
+          "question": "A security compromise results in the loss of control over critical ship systems, causing significant delays in cargo tracking and port shutdowns. Which major impact of phishing does this scenario represent?",
+          "sequence": 2,
+          "rightAnswer": "1"
+        }
+      ],
+      "publishedOn": "2025-12-31T03:30:00.000Z",
+      "expiresOn": "2026-01-01T05:46:49.809Z",
+      "validity": null,
+      "originSource": "Test",
+      "pdf": "61af3007-8879-43f8-8976-6e342815d26e.pdf",
+      "video": null,
+      "originalFileName": "f7c18a9c-c495-4eab-a959-7899507f83c2.pdf",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": true,
+      "deleted": false,
+      "createCertificate": true,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Safety Flash"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": null
+    },
+    {
+      "id": "7decf472-ebdf-4979-b105-971721d93a2c",
+      "createdAt": "2025-12-24T11:31:50.457Z",
+      "updatedAt": "2025-12-24T11:31:50.457Z",
+      "createdById": "clz74mout5673tke4npvk4rvq",
+      "updatedById": "clz74mout5673tke4npvk4rvq",
+      "companyId": "cln8k9sfo8290fip8d59mnv8i",
+      "name": "24/12-2",
+      "description": "test",
+      "duration": 60000,
+      "points": 1,
+      "category": "",
+      "trainingCategoryId": "cln8k9vdo01352bp8fyywt8mf",
+      "quiz": [
+        {
+          "id": "b3f76199-52ad-40fe-86c8-45731cd2af45",
+          "options": {
+            "1": "test",
+            "2": "",
+            "3": "",
+            "4": ""
+          },
+          "question": "test",
+          "sequence": 1,
+          "rightAnswer": "1"
+        }
+      ],
+      "publishedOn": "2025-12-24T05:00:00.000Z",
+      "expiresOn": "2025-12-25T11:25:47.188Z",
+      "validity": null,
+      "originSource": "test",
+      "pdf": "2cac47e6-e6dc-4656-9f32-bcca41490b08.pdf",
+      "video": null,
+      "originalFileName": "Unsafe use of electrical equipment in cabins.pdf",
+      "forSpecificUsers": false,
+      "users": [],
+      "forSpecificVessels": false,
+      "vessels": [],
+      "forSpecificRanks": false,
+      "ranks": [],
+      "forSpecificCompany": false,
+      "companies": [],
+      "canBeDownloaded": true,
+      "areQuestionRequiredForCompletion": true,
+      "deleted": false,
+      "createCertificate": false,
+      "isInduction": false,
+      "autoRepublishEnabled": false,
+      "republishEveryNDays": 0,
+      "nextRepublishAt": null,
+      "originalTrainingId": null,
+      "republishUntilDate": null,
+      "trainingCategory": {
+        "categoryName": "Safety Flash"
+      },
+      "createdBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "updatedBy": {
+        "firstName": "Default",
+        "name": "Mubarak CA"
+      },
+      "fileCompressionStatus": null
+    }
+  ],
+  "count": 272
+}
